@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="eo-bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="eo-bag" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <filter id="eo-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#eo-bg)"/>
+  <!-- Sync Orbit Arrows -->
+  <path d="M56 118 A74 74 0 0 1 180 68" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" filter="url(#eo-glow)"/>
+  <polygon points="186,52 194,78 166,76" fill="#34d399"/>
+  <path d="M200 138 A74 74 0 0 1 76 188" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" filter="url(#eo-glow)"/>
+  <polygon points="70,204 62,178 90,180" fill="#34d399"/>
+  <!-- Shopping Bag -->
+  <path d="M104 98 C104 82 114 72 128 72 C142 72 152 82 152 98" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <rect x="86" y="96" width="84" height="72" rx="14" fill="url(#eo-bag)"/>
+  <!-- Inner Commerce Cube Accent -->
+  <polygon points="128,112 150,124 128,136 106,124" fill="#0f766e"/>
+  <polygon points="106,128 126,140 126,158 106,146" fill="#14b8a6"/>
+  <polygon points="150,128 130,140 130,158 150,146" fill="#065f46"/>
+</svg>
