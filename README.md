@@ -1,4 +1,4 @@
-<a href="https://ahmed-abdelhamed.com/naqla-for-easyorders/"><img src=".wordpress-org/banner-1544x500.png" alt="Naqla Migrator & Sync for EasyOrders"></a>
+<a href="https://ahmed-abdelhamed.com/en/naqla-for-easyorders/"><img src=".wordpress-org/banner-1544x500.png" alt="Naqla Migrator & Sync for EasyOrders"></a>
 
 # Naqla Migrator & Sync for EasyOrders
 
@@ -10,7 +10,7 @@
 
 Moves an EasyOrders store to WooCommerce through the official API, then keeps stock, prices and new orders in sync.
 
-**[Product page](https://ahmed-abdelhamed.com/naqla-for-easyorders/)** · **[All my products](https://ahmed-abdelhamed.com/products/)** · **[About the author](https://ahmed-abdelhamed.com/about/)**
+**[Product page](https://ahmed-abdelhamed.com/en/naqla-for-easyorders/)** · **[All my products](https://ahmed-abdelhamed.com/en/products/)** · **[About the author](https://ahmed-abdelhamed.com/en/about/)**
 
 ## Why this plugin
 
@@ -75,9 +75,9 @@ The plugin talks directly to the EasyOrders API with your own key. There is no s
 
 ## Author
 
-Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/products/) I build from problems I meet in client work.
+Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/en/products/) I build from problems I meet in client work.
 
-Found a bug or have an idea? [Open an issue](https://github.com/elalmy/naqla-migrator-sync-for-easyorders/issues). For guides and details, see the [Naqla Migrator & Sync for EasyOrders page](https://ahmed-abdelhamed.com/naqla-for-easyorders/).
+Found a bug or have an idea? [Open an issue](https://github.com/elalmy/naqla-migrator-sync-for-easyorders/issues). For guides and details, see the [Naqla Migrator & Sync for EasyOrders page](https://ahmed-abdelhamed.com/en/naqla-for-easyorders/).
 
 ## License
 
